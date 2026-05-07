@@ -198,3 +198,22 @@
 #         else:
 #             return False
 
+# class SmallMixin:
+#     def size(self):
+#         return f'{self.name} is small'
+#
+# class Car(SmallMixin):
+#     def __init__(self, name, price):
+#         self.name = name
+#         self.price = price
+#
+# class House(SmallMixin):
+#     def __init__(self, name, address):
+#         self.name = name
+#         self.address = address
+#
+# car = Car('ToyCar', 100)
+# house = House('MyHouse', 'ул. Ленина 5')
+#
+# print(car.size())    # ToyCar is small
+# print(house.size())  # MyHouse is small
