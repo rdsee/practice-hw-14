@@ -217,3 +217,19 @@
 #
 # print(car.size())    # ToyCar is small
 # print(house.size())  # MyHouse is small
+
+# class Dog:
+#     def speak(self):
+#         return "Гав"
+#
+# class Cat:
+#     def speak(self):
+#         return "Мяу"
+#
+# class Duck:
+#     def speak(self):
+#         return "Кря"
+#
+# animals = [Dog(), Cat(), Duck()]
+# for animal in animals:
+#     print(animal.speak())  # у каждого своя реализация
